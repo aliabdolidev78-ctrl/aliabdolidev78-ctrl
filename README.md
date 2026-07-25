@@ -1,10 +1,4 @@
 # Hi, I'm Ali Abdoli
-Junior Front-End Developer looking for **Intern** & **Junior** Positions
-``` diff
-- Coding just UI
-+ Coding UI, Debuging, Testing, Performance
-```
-
 <!--
 **aliabdolidev78-ctrl/aliabdolidev78-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
