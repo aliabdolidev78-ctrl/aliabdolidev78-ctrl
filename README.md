@@ -1,6 +1,6 @@
 # Hi, I'm Ali Abdoli
 Junior Front-End Developer looking for **Intern** & **Junior** Positions
-```
+``` diff
 - Coding just UI
 + Coding UI, Debuging, Testing, Performance
 ```
